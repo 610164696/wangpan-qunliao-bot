@@ -7,6 +7,15 @@
 - `AI工具_安装包.msi`：Windows 64 位安装包（约 372 MB）
 - `AI工具_安装包.msi.sha256`：安装包 SHA256 校验值
 
+## 依赖（重要）
+
+本程序通过 **NapCatQQ Desktop** 连 QQ、通过 **酷V** 连微信，两个安装包随仓库提供：
+
+- `dependencies/NapCatQQ-Desktop-3.2.2.msi`（OneBot 协议，HTTP 3000 + WebSocket 3001）
+- `dependencies/酷V2.6.62.zip`（微信机器人框架）
+
+连接步骤见 `docs/连接配置-NapCat与酷V.md`。
+
 ## 安装
 
 双击 MSI 按提示安装（当前用户目录，无需管理员权限），桌面/开始菜单生成快捷方式。
@@ -29,3 +38,4 @@
 - 免费使用，无授权码、无到期限制
 - 程序不内置任何账号、Cookie、Token，全部由用户自行配置
 - 完整教程见仓库 README 与 docs 目录
+
