@@ -1,4 +1,4 @@
-﻿# 网盘助手 · 免费版
+# 网盘助手 · 免费版
 
 微信 / QQ 双平台机器人：网盘转存、监控、搜索与推送。**免费使用，无需授权码。**
 
@@ -42,7 +42,7 @@
 
 ### 安装包
 
-1. 在仓库的 **Releases** 页面下载 `AI工具_安装包.msi`（Windows 64 位，约 372 MB）。
+1. 在仓库的 [Releases 页面](https://github.com/610164696/wangpan-qunliao-bot/releases/latest) 下载 `wangpan-bot-setup-v1.0.0.msi`（Windows 64 位，约 372 MB，校验文件 `wangpan-bot-setup-v1.0.0.msi.sha256`）。
 2. 双击安装，按提示下一步即可，**不需要管理员权限**，会装到 `%LOCALAPPDATA%\AI工具`。
 3. 桌面和开始菜单会出现「启动AI工具」快捷方式。
 4. 卸载：开始菜单「卸载AI工具」，或 设置 → 应用 → 已安装的应用。
